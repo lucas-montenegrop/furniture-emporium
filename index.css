@@ -1,5 +1,5 @@
 body {
-  background-color: #a99595; /* very light grey example */
+  background-color: #d0fad3; /* very light grey example */
 }
 
 h1{
@@ -37,14 +37,15 @@ h2{
 }
 
 .description-price { 
-    background-color: aqua;
+    background-color: rgb(162, 255, 0);
     padding: 12px;
     border-radius: 8px;
     width: 300px;
+     margin-bottom: 40px;
     ;}
 
   button {
-  background-color: pink;
+  background-color: rgb(1, 56, 23);
   color: white;
   padding: 10px 20px;
   border: none;
