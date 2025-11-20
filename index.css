@@ -1,0 +1,54 @@
+body {
+  background-color: #a99595; /* very light grey example */
+}
+
+h1{
+   font-family: sans-serif;
+  font-size: 20pt; 
+}
+
+
+
+p{
+  font-family: sans-serif;
+  font-size: 12pt;
+  border: 2px solid black;
+  padding: 12px;
+  border-radius: 8px;
+  width: 300px;
+  border: none;
+}
+
+h2{
+   font-family: sans-serif;
+  font-size: 16pt; 
+}
+
+.price-new {
+  font-size: 32px;     /* bigger */
+  color: rgb(255, 0, 174);         /* pink price */
+  font-weight: bold;   /* optional */
+}
+
+.price-old {
+  font-size: 16px;     /* smaller */
+  color: rgb(45, 43, 45);
+  font-family: serif;  /* serif font */
+}
+
+.description-price { 
+    background-color: aqua;
+    padding: 12px;
+    border-radius: 8px;
+    width: 300px;
+    ;}
+
+  button {
+  background-color: pink;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
